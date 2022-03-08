@@ -6,3 +6,4 @@ Here is my document.
 ---|---|---
 |texto|texto|texto
 
+![My Stich](https://github.com/silcardinale/Tech-Writing/blob/main/stitch_800x600_7c896288.png)
