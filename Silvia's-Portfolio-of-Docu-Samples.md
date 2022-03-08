@@ -18,3 +18,10 @@ Here is my document.
 
 
 Contact me at [silvia@doofinder.com](mailto:silvia@doofinder.com)
+
+[This is my video](https://www.youtube.com/watch?v=fvU5CrdZmgY)
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=fvU5CrdZmgY">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
