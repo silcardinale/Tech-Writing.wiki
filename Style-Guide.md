@@ -14,7 +14,7 @@
 2. **Add visuals** (graphics, screenshots, diagrams, schemes, etc.)
 Use color magenta #FF00FF to highlight information in screenshots. 
 
-
+![Highlight color example](https://github.com/silcardinale/Tech-Writing/blob/main/Add%20synonyms.png)
 
 
 3. **Write concisely** - if you can omit words or phrases without changing the
