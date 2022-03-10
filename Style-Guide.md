@@ -3,15 +3,16 @@
 
 1. **Structure well** – organize text in logical chunks
 
-* Headings
-* Paragraphs
-* Sections
-* Tables
-* Bulleted lists
-* Numbered lists
+ * Headings
+ * Paragraphs
+ * Sections
+ * Tables
+ * Bulleted lists
+ * Numbered lists
 
 
 2. **Add visuals** (graphics, screenshots, diagrams, schemes, etc.)
+Use color magenta #FF00FF to highlight information in screenshots. 
 
 
 3. **Write concisely** - if you can omit words or phrases without changing the
@@ -19,7 +20,7 @@ meaning, do so.
 
 |👍 Good|👎 Bad|
 ---|---
-|To receive the newsletter, enter your name and e-mail address.|If you want to receive the newsletter to keep you informed, enter your name and current e-mail address. If you are not interested in receiving it, do not enter your name and e-mail address.|
+|_To receive the newsletter, enter your name and e-mail address_.|_If you want to receive the newsletter to keep you informed, enter your name and current e-mail address. If you are not interested in receiving it, do not enter your name and e-mail address._|
 
 
 
@@ -29,14 +30,14 @@ a list or table.
 
 |👍 Good|👎 Bad|
 ---|---
-|Change your password to something only you know. To change your password, follow the instructions on the logon screen.|It is vital for security reasons to choose a password that only you know; if you do not know how to change your password, follow the steps in the instruction on the logon screen.
+|_Change your password to something only you know. To change your password, follow the instructions on the logon screen._|_It is vital for security reasons to choose a password that only you know; if you do not know how to change your password, follow the steps in the instruction on the logon screen._|
 
 
 5. **Positive formulations**
 
 |👍 Good|👎 Bad|
 ---|---
-|To receive the notification, enter your name.|Do not enter your name if you do not want to receive the quality notification.
+|_To receive the notification, enter your name_.|_Do not enter your name if you do not want to receive the quality notification._
 
 
 6. **Active Voice** - always describe who does what. Make it clear whether the user or the system performs an action.
@@ -46,35 +47,35 @@ a list or table.
 
 |👍 Good|👎 Bad|
 ---|---
-|To permanently remove the text, choose Delete.|Choose Delete to remove the text permanently.
+|_To permanently remove the text, choose Delete._|_Choose Delete to remove the text permanently._
 
 
 8. **Describe actions that occur in a chronological sequence** in this sequence.
 
 |👍 Good|👎 Bad|
 ---|---
-|Enter the address, then choose Next.|Choose Next after entering the address.
+|_Enter the address, then choose Next._|_Choose Next after entering the address._
 
 
 9. **In conditional sentences, place the condition before the statement.**
 
 |👍 Good|👎 Bad|
 ---|---
-|If you want to proceed, choose Next.|Choose Next if you want to proceed.|
+|_If you want to proceed, choose Next_.|_Choose Next if you want to proceed._|
 
 
 10. **As a general rule, use the Present Simple Tense.**
 
 |👍 Good|👎 Bad|
 ---|---
-|The account assignment category determines how the system assigns accounts.|The account assignment category will determine how the system assigns accounts.|
+|_The account assignment category determines how the system assigns accounts._|_The account assignment category will determine how the system assigns accounts._|
 
 
 11. **Do not use jargon, slang, or colloquialisms.** 
 
 |👍 Good|👎 Bad|
 ---|---
-|When your request cannot be processed immediately, a message appears.|When the system is bogged down, you get a message.|
+|_When your request cannot be processed immediately, a message appears._|> > _When the system is bogged down, you get a message._|
 
 
 12. **Avoid using abbreviation**s - when you must use an abbreviation, spell out the first occurrence and place the abbreviation in parentheses
@@ -88,6 +89,7 @@ directly after it.
 
 
 15. **Use correct and consistent terminology.** 
+
 
 
 16. **Formulate in a way that is free of stereotypes** relating to gender, culture, ability, race, age, or similar.
