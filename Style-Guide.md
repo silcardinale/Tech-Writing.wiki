@@ -15,6 +15,8 @@
 Use color magenta #FF00FF to highlight information in screenshots. 
 
 
+
+
 3. **Write concisely** - if you can omit words or phrases without changing the
 meaning, do so.
 
